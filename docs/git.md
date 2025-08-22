@@ -1,8 +1,5 @@
-# 1.Git工作区，暂存区和版本库
-
-![image-20240801154107958](C:\Users\LZH\AppData\Roaming\Typora\typora-user-images\image-20240801154107958.png)
-
-# 2.git add添加到暂存区
+# Git使用
+# 1.git add添加到暂存区
 
 ```shell
 #将index.txt文本放到暂存区
@@ -13,7 +10,7 @@ git add ceshi/
 git add --all（或者git add .）
 ```
 
-# 3.git commit提交到历史区
+# 2.git commit提交到历史区
 
 ```shell
 #把暂存区的内容放到历史区
@@ -25,9 +22,11 @@ git commit -m"我是第一个版本"
 ```shell
 #查看当前历史区版本信息
 git log
+#显示每条提交信息
+git log --oneline
 ```
 
-# 4.历史版本回退
+# 3.历史版本回退
 
 ### 1.git reset --hard HEAD^(返回版本到工作区)
 
@@ -54,11 +53,8 @@ git reset --hard 版本号
 
 - ##### 作用二结合git add .修改bug后的提交信息
 
-### 3.git revert 与 git reset
 
-![image-20240801165242646](C:\Users\LZH\AppData\Roaming\Typora\typora-user-images\image-20240801165242646.png)
-
-# 5.git分支
+# 4.git分支
 
 ### 1.认识分支
 
@@ -135,7 +131,7 @@ git reset --hard 版本号
      git branch -d login
      ```
 
-# 6.分支合并冲突
+# 5.分支合并冲突
 
 - 当分支合并时与主分支冲突时，需要手动修改主分支的代码决定保留的代码部分，然后在进行：
 
@@ -146,7 +142,7 @@ git reset --hard 版本号
   git checkout 分支名
   ```
 
-# 7.git远程仓库拉取，推送
+# 6.git远程仓库拉取，推送
 
 ### 1.添加仓库地址
 
@@ -220,4 +216,3 @@ git push origin :login
 ```
 
 # 8.ignore文件（待更新）
-
